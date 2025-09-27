@@ -1,0 +1,15 @@
+:root {
+    --primary-100: #4d4d4d;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    background-color: var(--primary-100);
+}
+
+.modal-content {
+    margin: auto;
+    width: fit-content;
+}
